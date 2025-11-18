@@ -1,2 +1,2 @@
 Lab Sheet 17 - Product Manager App
-Edited by: BonJohn Mayores (BSIT-3B)
+Edited by: Aldwin (BSIT-3B)
